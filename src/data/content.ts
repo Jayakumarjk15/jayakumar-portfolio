@@ -6,8 +6,8 @@ export const profile = {
   location: "Bengaluru, Karnataka, India",
   email: "jaya.kumar.dev@outlook.com",
   phone: "+91 7904096302",
-  resume: "/JAYAKUMAR_TS.pdf", // file: public/JAYAKUMAR_TS.pdf
-  photo: "/JK-PROFILE.png", // file: public/JK-PROFILE.png (rename: no spaces)
+  resume: `${import.meta.env.BASE_URL}JAYAKUMAR_TS.pdf`, // file: public/JAYAKUMAR_TS.pdf
+  photo: `${import.meta.env.BASE_URL}JK-PROFILE.png`, // file: public/JK-PROFILE.png (rename: no spaces)
   github: "https://github.com/Jayakumarjk15",
   linkedin: "https://www.linkedin.com/in/jayakumar15",
   about: [
