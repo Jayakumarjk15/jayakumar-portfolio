@@ -1,0 +1,13 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --paper:246 241 233; --ink:22 19 15; --muted:107 100 90; --line:221 212 197; --card:251 248 242; --accent:200 69 43; }
+.dark { --paper:18 16 14; --ink:240 234 224; --muted:160 152 140; --line:52 47 42; --card:28 25 22; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply bg-paper font-sans text-ink antialiased transition-colors duration-500; background-image: radial-gradient(60rem 30rem at 85% -5%, rgb(var(--accent) / .12), transparent 70%), radial-gradient(40rem 25rem at -5% 60%, rgb(var(--accent) / .07), transparent 70%); background-attachment: fixed; }
+::selection { background: rgb(var(--accent)); color: #fff; }
+.btn { @apply inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition duration-300; }
+.btn-solid { @apply bg-accent text-white shadow-lg shadow-accent/30 hover:-translate-y-0.5 hover:shadow-xl; }
+.btn-ghost { @apply border border-ink/20 hover:border-accent hover:text-accent; }
+.btn-solid { position: relative; overflow: hidden; }
+.btn-solid::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / .35) 50%, transparent 70%); transform: translateX(-120%); animation: shine 4s ease-in-out infinite; }
+@keyframes shine { 0%, 60% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
